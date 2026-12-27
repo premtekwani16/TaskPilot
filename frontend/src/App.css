@@ -575,3 +575,30 @@ li {
   margin: 20px auto;
   flex-wrap: wrap;
 }
+
+.app-footer {
+  margin-top: 45px;
+  padding: 25px 15px;
+  background: #1e293b;
+  color: white;
+  text-align: center;
+}
+
+.app-footer p {
+  margin: 8px 0;
+}
+
+.app-footer a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.app-footer a:hover {
+  text-decoration: underline;
+}
+
+.app-footer .footer-copyright {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-top: 15px;
+}

@@ -14,7 +14,6 @@ import { AuthContext } from './context/AuthContext'
 
 import './App.css'
 
-// Protect Dashboard route
 function ProtectedRoute({ children }) {
   const { isAuthenticated, loading } = useContext(AuthContext)
 
@@ -27,6 +26,24 @@ function ProtectedRoute({ children }) {
   }
 
   return children
+}
+
+function Footer() {
+  return (
+    <footer className="app-footer">
+      <p>
+        Made with ❤️ by <strong>Prem Tekwani</strong>
+      </p>
+
+      <a href="mailto:premtekwani16@gmail.com">
+        premtekwani16@gmail.com
+      </a>
+
+      <p className="footer-copyright">
+        © {new Date().getFullYear()} TaskPilot. All rights reserved.
+      </p>
+    </footer>
+  )
 }
 
 function App() {
@@ -48,11 +65,11 @@ function App() {
 
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
-
         <Route path="/about" element={<About />} />
-
         <Route path="*" element={<NotFound />} />
       </Routes>
+
+      <Footer />
     </>
   )
 }
